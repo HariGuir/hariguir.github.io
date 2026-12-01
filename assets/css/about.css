@@ -1,0 +1,50 @@
+.hero-section {
+  padding: 3rem 0 5rem 0;
+  max-width: 680px;
+  margin: 0 auto 5rem auto;
+  text-align: center;
+}
+
+.hero-section h1 {
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  margin: 0 auto 3rem auto;
+  max-width: 780px;
+  text-align: center;
+}
+
+.projects-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  padding-bottom: 8rem;
+}
+
+.project-card {
+  width: 100%;
+  max-width: 780px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-image {
+  margin-bottom: 1.5rem;
+}
+
+.project-image img {
+  height: 260px;
+}
+
+.project-card h3 {
+  margin-bottom: 0.75rem;
+}
+
+.project-card p {
+  text-align: left;
+  margin-bottom: 1.75rem;
+}
