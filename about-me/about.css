@@ -5,46 +5,50 @@
   text-align: center;
 }
 
-.hero-section h1 {
-  margin-bottom: 1rem;
-}
-
-.section-title {
-  margin: 0 auto 3rem auto;
-  max-width: 780px;
+.about-section-title {
   text-align: center;
+  margin-bottom: 2rem;
 }
 
-.projects-grid {
+.story-stack {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 3rem;
-  padding-bottom: 8rem;
+  padding-bottom: 6rem;
+  border-bottom: 1px solid var(--border);
 }
-
-.project-card {
+.story-card {
   width: 100%;
   max-width: 780px;
   padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
 }
-
-.project-image {
+.story-image {
   margin-bottom: 1.5rem;
 }
-
-.project-image img {
+.story-image img {
+  width: 100%;
   height: 260px;
+  object-fit: cover;
+  display: block;
 }
-
-.project-card h3 {
+.story-meta {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
+.story-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
   margin-bottom: 0.75rem;
 }
-
-.project-card p {
+.story-card p {
+  font-size: 0.9rem;
+  color: var(--text-sub);
   text-align: left;
   margin-bottom: 1.75rem;
 }
